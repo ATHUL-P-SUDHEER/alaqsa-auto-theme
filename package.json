@@ -1,11 +1,11 @@
 {
   "name": "alaqsa-auto-theme",
   "version": "1.0.0",
-  "description": "Al-Aqsa Auto Performance — Salla theme (style clone of alaqsa reference site)",
+  "description": "Al-Aqsa Auto Performance \u2014 Salla theme (style clone of alaqsa reference site)",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/SallaApp/theme-raed.git"
+    "url": "git+https://github.com/callmeATHUL/al-aqsa-auto-performance.git"
   },
   "scripts": {
     "preinstall": "npx only-allow pnpm",
