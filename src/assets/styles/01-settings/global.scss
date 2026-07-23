@@ -1,0 +1,75 @@
+// Al-Aqsa Auto — design tokens cloned from http://31.97.235.122:8000/
+// Dark automotive performance UI
+
+$main-color: var(--color-primary);
+$infinte-color: var(--infinte-color);
+$main-text-color: var(--main-text-color);
+
+:root {
+  /* Al-Aqsa brand palette */
+  --aq-bg: #0a0a0a;
+  --aq-bg2: #0d0d0d;
+  --aq-surface: #141414;
+  --aq-surface2: #191919;
+  --aq-line: #262626;
+  --aq-line2: #383838;
+  --aq-text: #ffffff;
+  --aq-muted: #8a8a8a;
+  --aq-dim: #5f5f5f;
+  --aq-red: #c23a2e;
+  --aq-red2: #a82e24;
+  --aq-redglow: #c23a2e3d;
+  --aq-disp: "Changa", "Tajawal", sans-serif;
+  --aq-body: "Tajawal", sans-serif;
+  --aq-lat: "Inter", sans-serif;
+  --aq-maxw: 1200px;
+
+  /* Map into theme-raed variables */
+  --infinte-color: #5f5f5f;
+  --main-text-color: #ffffff;
+  --main-text-color-dark: #cfcfcf;
+
+  --color-primary: #c23a2e;
+  --color-primary-d: #a82e24;
+  --color-primary-dark: #a82e24;
+  --color-primary-l: #e05548;
+  --color-primary-reverse: #ffffff;
+  --color-text: #8a8a8a;
+  --bg-gray: #141414;
+  --color-grey: #191919;
+  --color-light-grey: #262626;
+
+  --font-sm: 0.8685714286rem;
+  --font-main: "Tajawal", "Changa", sans-serif;
+
+  --mm-ocd-width: calc(100% - 51px);
+
+  /* surface overrides used across raed */
+  --color-bg: #0a0a0a;
+  --color-bg-secondary: #0d0d0d;
+  --color-border: #262626;
+}
+
+body {
+  background: var(--aq-bg) !important;
+  color: var(--aq-text);
+  font-family: var(--aq-body);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4, .s-block__title, .store-header .navbar-brand {
+  font-family: var(--aq-disp);
+  font-weight: 800;
+}
+
+::selection {
+  background: var(--aq-red);
+  color: #fff;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--aq-red);
+  outline-offset: 3px;
+}

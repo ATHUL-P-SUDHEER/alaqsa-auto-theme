@@ -1,0 +1,214 @@
+{#
+  Al-Aqsa Auto landing — visual clone of http://31.97.235.122:8000/
+  Drop this component as the first homepage block in Design Studio.
+#}
+{% set wa = 'https://wa.me/966556766564?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%88%D8%AF%D9%8A%20%D8%A3%D8%B9%D8%AF%D9%84%20%D8%B3%D9%8A%D8%A7%D8%B1%D8%AA%D9%8A' %}
+{% set maps = 'https://maps.app.goo.gl/PsUGUe6vKSFrv2uh7' %}
+{% set ig = 'https://www.instagram.com/alaqsa.t1' %}
+{% set snap = 'https://www.snapchat.com/add/allaqsa11' %}
+{% set phone = '+966556766564' %}
+{% set img1 = 'images/alaqsa/img1.jpeg'|asset %}
+{% set img2 = 'images/alaqsa/img2.jpeg'|asset %}
+{% set img3 = 'images/alaqsa/img3.jpeg'|asset %}
+{% set img4 = 'images/alaqsa/img4.jpeg'|asset %}
+
+<section class="aq-landing" dir="rtl">
+  {# HERO #}
+  <div class="aq-hero">
+    <div class="aq-hero-top">
+      <div class="aq-hero-name">الأقصى لزينة السيارات · فلاتر رياضي · الرياض</div>
+      <h1>خلّي سيارتك<br><span class="r">تتنفّس.</span></h1>
+    </div>
+
+    <div class="aq-hero-stage">
+      <img src="{{ img1 }}" alt="محـل الأقصى لزينة السيارات" loading="eager">
+    </div>
+
+    <div class="aq-hero-bottom">
+      <p class="sub">فلاتر رياضية، انتيكات هواء، عوادم، مكابح وزينة — تركيب داخل ورشتنا في حي الأمل.</p>
+      <div class="aq-ctas">
+        <a class="aq-btn aq-btn-red" href="{{ wa }}" target="_blank" rel="noopener">راسلنا واتساب</a>
+        <a class="aq-btn aq-btn-line" href="{{ maps }}" target="_blank" rel="noopener">الاتجاهات</a>
+        <a class="aq-btn aq-btn-line" href="{{ link('product.index') }}">المنتجات</a>
+      </div>
+    </div>
+  </div>
+
+  {# BRAND TICKER #}
+  <div class="aq-ticker" aria-hidden="true">
+    <div class="track">
+      {% set brands = ['K&N','BBK','Spectre','Brembo','aFe','MagnaFlow','Borla','Eibach'] %}
+      {% for round in 1..2 %}
+        {% for b in brands %}
+          <span class="it">{{ b }}</span>
+        {% endfor %}
+      {% endfor %}
+    </div>
+  </div>
+
+  {# ABOUT #}
+  <section class="aq-band" id="about">
+    <div class="aq-wrap aq-about-grid">
+      <figure class="aq-about-photo">
+        <img src="{{ img2 }}" alt="من داخل المحل" loading="lazy">
+        <figcaption class="cap">المحل · حي الأمل</figcaption>
+      </figure>
+      <div class="aq-about-body">
+        <span class="aq-tag">المحل</span>
+        <h2>ورشة رياض تتعامل مع كل سيارة كأنها سيارتها.</h2>
+        <p>
+          من فلتر رياضي بسيط إلى تجهيز كامل للمحرك، عوادم، مكابح وزينة —
+          كل شي يتركّب ويُجرّب عندنا، ويُشرح لك بوضوح، ويخلص بنفس الزيارة.
+          محل يجي له الناس من كل الرياض.
+        </p>
+        <blockquote class="aq-pullquote">
+          «تعامل راقٍ من أبو ذياب، ومحلّ شامل لأغلب الاحتياجات.»
+          <cite>عميل — تقييم قوقل</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  {# SERVICES #}
+  <section class="aq-band aq-menu" id="services">
+    <div class="aq-wrap">
+      <div class="aq-band-head">
+        <span class="aq-tag">خدماتنا</span>
+        <h2>كل شي لسيارتك، تحت سقف واحد.</h2>
+      </div>
+
+      {% set services = [
+        {k:'01', t:'فلاتر رياضية', d:'تنفّس أعمق وعزم أوضح — فلتر يتغسل ويرجع جديد.'},
+        {k:'02', t:'انتيكات وصناديق هواء', d:'هواء أبرد وأنظف يوصل للمحرك، استجابة أسرع.'},
+        {k:'03', t:'عوادم ومخارج', d:'صوت وأداء على ذوقك — مَجنافلو، بورلا، aFe.'},
+        {k:'04', t:'مكابح وتعليق', d:'بريمبو وآيباخ — توقّف أقوى وثبات أعلى.'},
+        {k:'05', t:'إضاءة وزينة خارجية', d:'تفاصيل تخلّي سيارتك تتميّز، ليل ونهار.'},
+        {k:'06', t:'تركيب داخل الورشة', d:'كل قطعة تتركّب وتُفحص وترجعها جاهزة للسواقة.'}
+      ] %}
+
+      {% for s in services %}
+        <a class="aq-svc" href="{{ wa }}" target="_blank" rel="noopener">
+          <span class="k">{{ s.k }}</span>
+          <div class="aq-svc-b">
+            <h3>{{ s.t }}</h3>
+            <p>{{ s.d }}</p>
+          </div>
+          <span class="go">↖</span>
+        </a>
+      {% endfor %}
+    </div>
+  </section>
+
+  {# GALLERY / WORK #}
+  <section class="aq-band" id="work">
+    <div class="aq-wrap">
+      <div class="aq-band-head">
+        <span class="aq-tag">أعمالنا</span>
+        <h2>من داخل المحل.</h2>
+      </div>
+      <div class="aq-gal">
+        <figure class="aq-gtile big">
+          <img src="{{ img1 }}" alt="واجهة المحل" loading="lazy">
+          <figcaption>واجهة المحل — الأقصى</figcaption>
+        </figure>
+        <figure class="aq-gtile">
+          <img src="{{ img3 }}" alt="قطع تعديل وأداء" loading="lazy">
+          <figcaption>قطع تعديل وأداء</figcaption>
+        </figure>
+        <figure class="aq-gtile">
+          <img src="{{ img4 }}" alt="عوادم ومخارج" loading="lazy">
+          <figcaption>عوادم ومخارج</figcaption>
+        </figure>
+      </div>
+      <p class="aq-gal-note">
+        صور وأعمال أكثر على انستقرام
+        <a href="{{ ig }}" target="_blank" rel="noopener">@alaqsa.t1</a>
+      </p>
+    </div>
+  </section>
+
+  {# CONTACT #}
+  <section class="aq-band aq-contact" id="contact">
+    <div class="aq-wrap">
+      <div class="aq-band-head">
+        <span class="aq-tag">تواصل</span>
+        <h2>تعال نخلّي سيارتك تتنفّس صح.</h2>
+        <p>راسلنا واتساب وقل لنا سيارتك وش تبي، أو عدّ علينا في المحل.</p>
+      </div>
+
+      <div class="aq-contact-grid">
+        <div class="aq-c-list">
+          <a class="aq-c-row" href="{{ maps }}" target="_blank" rel="noopener">
+            <span class="ico">📍</span>
+            <span>
+              <div class="k">الموقع</div>
+              <div class="v">٢٨٨٢ ابن الأنباري، حي الأمل، الرياض</div>
+            </span>
+            <span class="go">↖</span>
+          </a>
+          <a class="aq-c-row" href="tel:{{ phone }}">
+            <span class="ico">☎</span>
+            <span>
+              <div class="k">اتصال</div>
+              <div class="v" style="font-family:var(--aq-lat);direction:ltr">+966 55 676 6564</div>
+            </span>
+            <span class="go">↖</span>
+          </a>
+          <a class="aq-c-row" href="{{ ig }}" target="_blank" rel="noopener">
+            <span class="ico">◎</span>
+            <span>
+              <div class="k">انستقرام</div>
+              <div class="v">@alaqsa.t1</div>
+            </span>
+            <span class="go">↖</span>
+          </a>
+          <a class="aq-c-row" href="{{ snap }}" target="_blank" rel="noopener">
+            <span class="ico">👻</span>
+            <span>
+              <div class="k">سناب شات</div>
+              <div class="v">allaqsa11</div>
+            </span>
+            <span class="go">↖</span>
+          </a>
+          <div class="aq-c-row">
+            <span class="ico">◷</span>
+            <span>
+              <div class="k">الدوام</div>
+              <div class="v">السبت–الخميس ٩–١ و ٤–١٠ · الجمعة ٤–١٠ مساءً</div>
+            </span>
+          </div>
+        </div>
+
+        <div class="aq-map">
+          <iframe
+            title="موقع الأقصى لزينة السيارات"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=24.6476684,46.7238895&z=16&output=embed"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+
+      <div class="aq-cta-final">
+        <h2>سيارتك تستاهل تشتغل وتبان مثل ما تتمنّى.</h2>
+        <p>قل لنا وش تسوق، نقول لك وش ممكن.</p>
+        <div class="aq-ctas">
+          <a class="aq-btn aq-btn-red" href="{{ wa }}" target="_blank" rel="noopener">ابدأ المحادثة</a>
+          <a class="aq-btn aq-btn-line" href="{{ maps }}" target="_blank" rel="noopener">زورنا في المحل</a>
+        </div>
+      </div>
+
+      <div class="aq-foot-mini">
+        <div>
+          <strong style="color:#fff;font-family:var(--aq-disp)">الأقصى لزينة السيارات</strong>
+          <div class="aq-badge">Salla · Al-Aqsa Theme</div>
+        </div>
+        <div class="aq-foot-note">
+          معاينة لموقع الأقصى لزينة السيارات بصور المحل الفعلية.
+          الأرقام والحسابات والدوام للتأكيد قبل الإطلاق.
+        </div>
+      </div>
+    </div>
+  </section>
+</section>
